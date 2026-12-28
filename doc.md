@@ -15,7 +15,7 @@ Features
 ✅ Bcrypt password hashing
 ✅ Clean architecture
 Tech Stack
-Go 1.21+
+Go 1.27.5+
 Gin - HTTP web framework
 JWT (golang-jwt/jwt/v5) - JSON Web Tokens
 Swagger (swaggo) - API documentation
@@ -44,7 +44,7 @@ auth-service/
         └── password.go             # Password utilities
 Quick Start
 Prerequisites
-Go 1.21 or higher
+Go 1.27.5 or higher
 Make (optional)
 Installation
 Clone the repository
